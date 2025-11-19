@@ -4,6 +4,7 @@ add_library(libvtsh STATIC
     vtsh_parser.c
     vtsh_executor.c
     vtsh_signals.c
+    vtsh_completion.c
 )
 
 target_include_directories(libvtsh PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
