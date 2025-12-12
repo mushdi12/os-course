@@ -1,3 +1,5 @@
 #pragma once
 
-const char* vtsh_prompt();
+void vtsh_loop(void);
+
+void vtsh_setup_signal_handlers(void);
