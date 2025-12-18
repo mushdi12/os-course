@@ -1,6 +1,6 @@
 add_library(
     vtpc
-    STATIC
+    SHARED
     vtpc.c
 )
 
@@ -9,3 +9,5 @@ target_include_directories(
     PUBLIC
     .
 )
+
+set_target_properties(vtpc PROPERTIES POSITION_INDEPENDENT_CODE ON)
